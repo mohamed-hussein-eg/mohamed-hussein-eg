@@ -8,11 +8,11 @@ I'm looking for an internship or part-time work in data analysis or a nearby are
 
 ## Project
 
-**Customer segmentation, Machine Learning course project (team of six)** — [repo](https://github.com/mohamed-essam-eg/ml-customer-segmentation)
+**Customer segmentation, Machine Learning course project (team of six)** — [repo](https://github.com/mohamed-hussein-eg/ml-309-customer-segmentation)
 
-Segments the customers of a UK online gift retailer by purchasing behaviour: RFM features, five clustering algorithms compared on silhouette and Davies-Bouldin, then a repeat-purchase classifier with seven models and GridSearchCV tuning. 3,065 customers, 2 segments.
+Segments the customers of a UK online gift retailer on the UCI Online Retail dataset: 541,909 transaction lines, 392,692 left after cleaning, 4,338 customers. RFM features, then five clustering algorithms (K-Means, Agglomerative, DBSCAN, Gaussian Mixture, Birch) compared on silhouette and Davies-Bouldin, with the newer density methods (DBSCAN++, HDBSCAN) and MiniBatch K-Means as the bonus, followed by cluster profiling, personas and an interactive GUI.
 
-*My part:* data and cleaning, 270,254 raw transaction lines to 186,155 clean rows, handling missing customer IDs, duplicates, returns and outliers.
+*My part (part 6 of six):* model evaluation and comparison, cluster profiling and personas, the interactive GUI, and the MiniBatch K-Means comparison.
 
 Currently: a hotel-bookings data warehouse with an SSIS load and a three-page Power BI report.
 
